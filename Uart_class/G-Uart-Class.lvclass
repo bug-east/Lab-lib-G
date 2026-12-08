@@ -1,0 +1,206 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<LVClass LVVersion="25008000">
+	<Property Name="NI.Lib.Icon" Type="Bin">*1#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!(]!!!*Q(C=\&gt;8"=&gt;MQ%!8143;(8.6"2CVM#WJ",7Q,SN&amp;(N&lt;!NK!7VM#WI"&lt;8A0$%94UZ2$P%E"Y.?G@I%A7=11U&gt;M\7P%FXB^VL\`NHV=@X&lt;^39O0^N(_&lt;8NZOEH@@=^_CM?,3)VK63LD-&gt;8LS%=_]J'0@/1N&lt;XH,7^\SFJ?]Z#5P?=F,HP+5JTTF+5`Z&gt;MB$(P+1)YX*RU2DU$(![)Q3YW.YBG&gt;YBM@8'*\B':\B'2Z&gt;9HC':XC':XD=&amp;M-T0--T0-.DK%USWS(H'2\$2`-U4`-U4`/9-JKH!&gt;JE&lt;?!W#%;UC_WE?:KH?:R']T20]T20]\A=T&gt;-]T&gt;-]T?/7&lt;66[UTQ//9^BIHC+JXC+JXA-(=640-640-6DOCC?YCG)-G%:(#(+4;6$_6)]R?.8&amp;%`R&amp;%`R&amp;)^,WR/K&lt;75?GM=BZUG?Z%G?Z%E?1U4S*%`S*%`S'$;3*XG3*XG3RV320-G40!G3*D6^J-(3D;F4#J,(T\:&lt;=HN+P5FS/S,7ZIWV+7.NNFC&lt;+.&lt;GC0819TX-7!]JVO,(7N29CR6L%7,^=&lt;(1M4#R*IFV][.DX(X?V&amp;6&gt;V&amp;G&gt;V&amp;%&gt;V&amp;\N(L@_Z9\X_TVONVN=L^?Y8#ZR0J`D&gt;$L&amp;]8C-Q_%1_`U_&gt;LP&gt;WWPAG_0NB@$TP@4C`%`KH@[8`A@PRPA=PYZLD8Y!#/7SO!!!!!!</Property>
+	<Property Name="NI.Lib.SourceVersion" Type="Int">620789760</Property>
+	<Property Name="NI.Lib.Version" Type="Str">1.0.0.3</Property>
+	<Property Name="NI.LVClass.ClassNameVisibleInProbe" Type="Bool">true</Property>
+	<Property Name="NI.LVClass.DataValRefToSelfLimitedLibFlag" Type="Bool">true</Property>
+	<Property Name="NI.LVClass.FlattenedPrivateDataCTL" Type="Bin">*1#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!#KN5F.31QU+!!.-6E.$4%*76Q!!*;1!!!5*!!!!)!!!*91!!!!:!!!!!22(,66B=H1N1WRB=X-O&lt;(:D&lt;'&amp;T=Q!!!!!!!+!F!)!!!$!!!#A!!!!!!!!%!!-!0!#]!"^!A!)!!!!!!1!"!!&lt;`````!!!!!!!!!!!!!!!!6";59&gt;;"#57^RRTJV-%^Z!!!!!Q!!!!1!#%!!"'SW0?W=CR!P$__^&gt;%14Y&lt;5(9T:DQ#S"/G!#:DM_%*_!!!!!!!!!!!SY&lt;%,!W7Q3Z4R$4?&lt;K*(G!1!!!0`````5(9T:DQ#S"/G!#:DM_%*_!!!!%+&gt;D,1C&amp;T_QBSE.MZ&lt;SF!H=!!!!%!!!!!!!!!#=!!5R71U-!!!!"!!*735R#!!!!!&amp;"53$!!!!!&amp;!!%!!1!!!!!#!!-!!!!!!A!"!!!!!!!D!!!!((C=9W"H9'JAO-!!R)R!&amp;B?1R;1!Z(VA%'!!!&amp;8O"CE!!!!!&amp;!!!!""YH'.A9_"EY)"$"A!"^Q!Y!!!!8Q!!!5*YH'.AQ!4`A1")-4)Q-0-";69U=4!.9V-4Y$)8FVV1=79A:A'Z-S$%QQ$+2A/K$1Q=1)I,R&amp;989/3#'=$!Q,1(3$/"&gt;%&amp;.5Y*)-&lt;U"YB0IZP"$[1N)9A$U)#K6!!!!!!Q!!6:*2&amp;-!!!!!!!-!!!'&gt;!!!$A(C=+W"E9-AUND!\!+3:A6C6I9%B/4]FF:="S'?!A$&gt;-$"3$!+BZ7GDCBA=/JQ'"(L^]#ZD@\;,#UFSDQM.5SP?`2)5DY!6)M0E)R_&amp;ODZTDDD:A*2R:$&amp;E-!@]$-ZK0])"V)_H09A"K%Q&amp;BK%Y?.0.^6&amp;A-$T25+D/5#B^P.''%O#)1KJDF-%(^10="T?!Y_*#F&gt;S*9I".%&gt;I9Q3BRX9&gt;12!\*\?2A$%?Z'=V^9.^"879RB-0FONO-/'C$W=1=2#*5"I3IA6!')WA%CYAZD#^?VL_`N9A83&lt;%BC$F$=!-3A?)6B01:'"J#(G9#Q!UD`_@``PQV1B!EKJAA6!\&amp;P1NE;3(J_1M59'?TB9L0B?B"CU6!R"S4XA/Q!W&lt;183'N!W9?B\!;I_U&amp;CL%"$*E$:0%"W!:1N$'2PA,+FA'Q"+&amp;M2S0Y!:;N"W1?AM9J//`O\O#+((3B&gt;Q^+Y/2!HZR99'/B6"_B%'_I5"98%AODA7*VK)&amp;OHV%?H.&amp;QH.&gt;T'V!\%!#%@(3?&gt;5K@;7A9TE.[#Z$)SN$)!!0&lt;VJ:M!!!!!!!*3!!!%0(C=D:00;R."&amp;-&gt;HES'N7,PR"\DC1:$R5"D#,M9W7*&amp;19SE9-'GF/&lt;3VBZJ#"6%E#UI4$;Q,(=@=)PB060"C;4RUI['.HLQ,AJ@3%-`C16T@W^WE56PL\-[_NW_`\]VHX_YE#3&amp;,ZR0$Z4!B9971=[2-&amp;O\?SJ/?M2-G_Y[JX,4V.3',,#U,&lt;%)57&amp;Q5G?[/O--\_.BK^)O[Y&gt;DPV7K^U,@3&lt;-X#'J6R+F)M&lt;GV2V-JR;DO&amp;YV+8%7O4LB_#L.JBO,1(V^%94AV$RD&gt;"KY)_ESH))*"Q5C:EXWC+]2)7YV"M+-69OX],&lt;H"F/=OY`?F2&lt;.%&lt;-@8-%Y`X.BSZ[9!N;DOKX5"XEU+";Y_`')Z6:)RU;&amp;^C)5#N4&amp;#2"G*9H-LE&lt;\Q5?3-_&lt;]4HJ@`CV4R?T??.?LR;Q+M"\^!@P,W&gt;N,YLZKE/[L;('P61D[YUWR'V[KCP(;O2O$E`]Q[B,=&gt;LMUQTX;IDPQ[X6!QQ\%%WU_H"\P?B5'9$-KH`OF1/M%K7CB.-:KDBD'9JC&amp;2\W_`*8S*V$67,(&gt;F'6R&lt;KSE+_,/4*1J\MR@`)40.AS?2?%IG+1'$M"6V_1)H[`'XZ):K[_+AX^1_&amp;Q&lt;D3?P84&gt;?%(7!8DZSH&gt;0!8SHG95Q\G96;$J,1';`4@)!7/V`&lt;G'WUPJC36B(I.)##T/.:A`8.&gt;&amp;`YXC_W&amp;SR-P"W/HA_6GC&gt;70Z1*=-;F[ZHLL;OS\O;&gt;3/Q&amp;SY=U`89]M:0G0Q_Z-XZN"/T@&amp;F],G:ZG;/ZX/8,FR'"]]U(_0G7+F%@A'RICT?!!!!!!'A!!!#G(C=&gt;:)R3].1%-?P\6-=+F'I5%3QS"-[0#4&amp;7KK)J$6+F9#NCB6%F[JI5#S3OJ3+%$,%:TZ+&amp;R@"+7*R^QMY#X5I$JW%?-^GC%5@O8O8X`XPDJ=8"1"/:\-:.Q111:O''[B=("Z"9+FB_(@NG"^:LF+6;V3R.:KW63I8P&gt;3\S*GN)@P&amp;[EL7&amp;$:'5&gt;IJ%+&amp;"L7Q_C6$7C2YK?67C%\]CVKPIQ+]+%\M38C67VRDG'7?6Y*AE(WS(5SZ'$*5S"]MV#!=/]UC-J)0?U7A#]YG3:^#U(DE2)`QZ)Z9L7&lt;?^+&lt;X;!1[G+RJ42+Q^&gt;CR.KKD%111&gt;*5AH#JC?M.TL=8R*9F0KS='4'K`NB&lt;ZT/C6C&lt;V0Z5RJ2#,J#F"&gt;DUI-30\:T=&lt;M5_Z2'V[,I=C46N4NG+XPQ`0_X`GMVWW_0!\C(!ER"UZ%)*KYOD-'8ZXHH!&lt;9/089(]A]4VP4LTQ+[O+`&lt;$&lt;"\HSG_@HF$8?H`8Y1WAV;J6KZG[E7WFW+8G^P\9N`;:X7-75VDN4)\+C`/,9F!0"L,MVK_U1$Y"CWYH"]!!!!4!!!!#8C=9W"A9'2E!!)!!"1!!Q!!!!!-*2#!!!!B"$)V,D%!!!!!$#5!A!!!)11S.3YQ!!!!!!QF%)!!!#%%-D5O-1!!!!!-*1#!!!!B"$)V,D!!!!!!$#51A!!!)11S.3YR!!!!!"1"!!!!^6=VAHEGIIQO=V*/"EEZH1!!!!U!!!!!!!!!!!!!!!!!!!!!!!!!A0````_!!!!"A!!!!9!!!!'!!!!"A!!!!9!!!!'!!!!"A!!!!9!!!!'!!!!"A!!!!9"A!!'"G!!"BA9!!:A"A!'A!%!"M!$!!;Q$1!'D$M!"I06!!;!KQ!'A.5!"I#L!!;!V1!'A+M!"I$6!!:ALA!''.A!"A&lt;A!!9"A!!(`````!!!%!0```````````````````````````````````````````Q!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0``!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``]!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$``Q!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0``!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``]!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$``Q!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0``!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``]!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!$``Q!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!0``!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!``]!!!!!!!!!!(BY!!!!!!!!!!!!!!!!!!!!!!!!!!$``Q!!!!!!!(CMKKOM?!!!!!!!!!!!!!!!!!!!!!!!!0``!!!!!(CMKK/DI[/LL(A!!!!!!!!!!!!!!!!!!!!!``]!!(CMKK/DI[/DI[/DK[RY!!!!!!!!!!!!!!!!!!$``Q#LKK/DI[/DI[/DI[/DI[OM!!!!!!!!!!!!!!!!!0``!+KKI[/DI[/DI[/DI[/D`KM!!!!!!!!!!!!!!!!!``]!KKOLKK/DI[/DI[/D`P\_KA!!!!!!!!!!!!!!!!$``Q#KK[OLK[KDI[/D`P\_`P[K!!!!!!!!!!!!!!!!!0``!+KLK[OLK[OKL0\_`P\_`KI!!!!!!!!!!!!!!!!!``]!KKOLK[OLK[P_`P\_`P\_KA!!!!!!!!!!!!!!!!$``Q#KK[OLK[OLK`\_`P\_`P[K!!!!!!!!!!!!!!!!!0``!+KLK[OLK[OL`P\_`P\_`KI!!!!!!!!!!!!!!!!!``]!KKOLK[OLK[P_`P\_`P\_KA!!!!!!!!!!!!!!!!$``Q#KK[OLK[OLK`\_`P\_`P[K!!!!!!!!!!!!!!!!!0``!+OLK[OLK[OL`P\_`P\_K[M!!!!!!!!!!!!!!!!!``]!!+3KK[OLK[P_`P\_K[SE!!!!!!!!!!!!!!!!!!$``Q!!!!#EK[OLK`\_K[OE!!!!!!!!!!!!!!!!!!!!!0``!!!!!!!!J+OLK[OD!!!!!!!!!!!!!!!!!!!!!!!!``]!!!!!!!!!!+3D!!!!!!!!!!!!!!!!!!!!!!!!!!$```````````````````````````````````````````]!!!!#!!%!!!!!!!Q!!5:13&amp;!!!!!!!!-!!!!%!!!!!!!!!+EF!)!!!!!!!1!%!!!!!1!!!!!!!Q!!!!ND&lt;'&amp;T=V.U=GFO:S5!A!!!!!!"!!A!-0````]!!1!!!!!!%D]K/DII35Z46&amp;*]5U^$3U65+1!!!!!!!!!.:'FT='RB?5:J&lt;(2F=C5!A!!!!!!"!!5!"Q!!!1!!!!%A!!!!!!!!!!!*&gt;(FQ:5.M98.T*1#!!!!!!!%!#!!Q`````Q!"!!!!!!!&amp;37ZT&gt;()!!!!!!!!!!!!!K35!A!!!!!!"!!1!!!!"!!!!!!!$!!!!#W.M98.T5X2S;7ZH*1#!!!!!!!%!#!!Q`````Q!"!!!!!!!30SI[/CB*4F.55HR44U.,261J!!!!!!!!!!VE;8.Q&lt;'&amp;Z2GFM&gt;'6S*1#!!!!!!!%!"1!(!!!"!!!!!3!!!!!!!!!!!!FU?8"F1WRB=X-F!)!!!!!!!1!)!$$`````!!%!!!!!!!6*&lt;H.U=A!!!!!!!!!!!!S+!!!S7HC=T:M0&gt;&amp;06'=#`^`,3PK2JGR&lt;;'G(EN&lt;S%VFE;7A8"0QA'H)Z2J?6@NS/E4;"6;&amp;C;+P[:IMO[Y&gt;1*$JQ[R^1$&lt;H.(X%$QH+%S6ZH(4%(="(&amp;;\&amp;#0/-^1R[R)GHXXP&lt;S]_`[EC150$9@L/_&amp;_XX@P`8\@^^X=&gt;Q7I8_!]CRW%7R0!/)`DQZQ%W).R"K#XFI@5R^M$TPH-F]#-&gt;D%*O*3@\XS,(74'*M!2D(NZHX]N(-0?S=0*'^GFT"(HO^AVT_F#:@9%&amp;!@D&amp;=S69J^4X$J78'N6N)[#-=[\G5&amp;WE?D_H,]\&amp;E;$%+MG&lt;5EN-QC-PZ,D9F8&lt;HXLGEZB)PL86]CZ*J3U"4H_]-#,W45#.;0I&amp;338&lt;QI&lt;:[R36A#KL9&gt;OW&lt;;J1C3TEF9:R!=KQ9:2;Q\9-)6/+-FVCX\G3D&amp;W314NL&amp;$N_^_"^:/R%3#][3ISD*)KN4MW9C#JCC5MFM@\_@B4$.C87HI$29N^-XM7`'TRE,&lt;Q[NB-99',\Y'TQ^#\BE[X*;SXLW0.,ZB*83"+F[!X0.-&lt;:B-^.#4AH&amp;G?8!K&gt;9X!W03\\A&amp;&amp;^=2(QR7`+&amp;T&lt;`7#;IT&amp;G:RBJ`LL3L;@4D_\/P\8EY]^`&lt;4P&gt;M0'PVSM4^OGU)G4&lt;2,3%!&amp;=/QO?)R?YT"MW&lt;)&amp;ZYWN+HI*CF;)@7GZ5;HB+_M=6.?:7&amp;58&lt;$IOG(_A?4F:.-]U6C'6EUBNF^L&amp;5POJV#Z1W;V(&gt;EO=_I&amp;KW$X`^,-\':'[6==O&lt;')XQV.$=$B&amp;&amp;K,9X9TLMQ-W$3&amp;T!=L=JG&amp;X-^L:I&gt;A:CNWJ"H9X+[&lt;3\'\=O&amp;%DBK[9FG;89RC&amp;X?4*Z%H#\NTE1=M'[*@9F8F%8B?IP'Z!+_NBP:&lt;8*=&amp;YC2GPZ&lt;"G;!=)?3!TSW^`]PF$B&amp;CD*VL.;/7:,_#?L,3W'7DFE+XVW7F&gt;BEPE71S?&amp;F#:N3D-WC2#DULNWV,\EN4_37KX3OWD5LN2;O_3WNN6IK`6%3V02E0UCN.0&gt;.3-["[G(_Y@AMY&lt;^%2D@W!_AZYB:&amp;&lt;LC5;:(J3Z0TP2._G**K,:C&lt;YZ\;Z-8!`_)XG!/1J\*;ZNENR]^+%`,I"3&amp;7=E"Z*&gt;%*(]9&amp;(]]'`44-SA)W\+)2/8,LCC;991#87&amp;OS.N);%TM$+E]]P0%`!R6H&amp;_N,`0@4766+%?WCEC#B,Q(W3Z8ORLF-.!=J]6GG!-"/86+(&amp;D&lt;^&lt;J3CXR4YG"V0/&gt;P-PG4BH=E)"DQ&lt;B!6"61%77&amp;)F46J#RVME2;[G1SC=KRF3=6KY1VS*&gt;)PL(6CLPN+:W/"(S#0E?6XZ38S5&amp;5ZK(3&lt;Y!DN3LJU6G%8L=-=Q8ERQ4S%+ME8:R6K?&amp;W]V8SY%W\%O0;LOGZ)5#@_?.74";-0)\&gt;:"Q=`BE$B9K\DG&gt;C\X_[:%%_&lt;P2#VG2REEY7(]D*AP0W7':&gt;)STU-*R(Z$Q,7?MLVF@4)IS6&amp;PF1&amp;L&amp;C@EHVO!I43T#?"T-6.LO1T5&gt;AO52%PM,GO[:M&amp;C!_Y2T9&gt;,9'OI.#*"!.#&gt;64*`N].4IS$S?A0RDH##BW4?INBH0A9BUI*U[=Q/8%FA+&amp;26$Q'VNN,/K:[&amp;OGMP)P8/D*9B]L;@6*QSZ&amp;S_/1F4$MWL5,.7&amp;L2IQ$OQB3FUL3JD&amp;I-R)D&gt;S7ZIJ+UWKZJ9H!U2_3YMF#DK5,ZC=-@47POIWH6D!;D`$U=$&gt;&lt;H9IJ@?=8,=$2P(PIHDK;\Z^@3;+R+@!`YV&amp;A@K+/?*V,0N?LTZ[^J9_:^1Z5MQ/H0S!\_"R4&amp;]QJECP/]0;R8!'^FUFN&amp;Y@S3"O&gt;(%/?^-%?,]]M:=7\/!?@#9#!;%&amp;I\IFV#^15G,-?`(J&lt;`.K*9@G6%M&lt;TX$,#]&lt;\AM\T&gt;B/&gt;_%Z97YTU/5),VNW*M=1%5N7J;@T=BS;QYM&amp;[]+2$KC.QL6PGG&gt;Y=[1#=X0%ZKP6'C7^9_$[4!*'H5U\^_`0U?;#R/Q7_&lt;(I9O27JC;AV:/U&gt;I\U=8.R8&amp;&lt;'I."&lt;N&lt;VI5\O/Y()&gt;&gt;;G69'WE-LKHU&gt;5Z,RAD"Q0SE][!Z'$&amp;0`&amp;B/**;K*+53QZ15NR,\WP#-E5]T4&amp;*2`B$-$WE5LT6JJG!+3Z!;*;GP_1E?:&lt;=K#ZL#M;8J8+T*.]UY2*Z.G%[4_;-(U?7LF=_=UT0+;XG4.&gt;^V7:&gt;FAG4@4BX`-N^2.^+DD&lt;2R4'/YQ94U$ZBD/$]5Y4D"NSQ@A:'O/!D,&amp;.A`&amp;2]C..&gt;.F&amp;6\(I'GU\;O4[51X8$=DV;LB6S`8GD&amp;TXZ-,VMB8B'Y3W='=U%FYR2+\?1LC?K?7[(KX-/D7O(T^.O8IG__I\`+,'O87,'G@0TJ`8X&amp;2X78.4K@+&amp;Y"638_8\G_@6_:PGU@_5_ELF\T=D+BJ_/[+3_O_'G^3@-)E'_R"*(&lt;@&lt;']FWGV5ML5&lt;YN]!3,@S`S!D`]FSW+.'/F;&amp;Q&gt;Z3E^+Z1GQHW$QRXQUU/"9@?&gt;$]UICD\Z9D;&gt;$^]"D&lt;&gt;PRLOJHO4S;;\Q'44X:C!OR4F7R$G)\"+?VR[$Y(Z=AHG-B6G+YCQ/A?9R]TK$,3O#!H.I=D+DMZ!N#0=;&lt;_M02!2KJPV9+/`@S&lt;\?Y&amp;EKFAS610D=;N3DZ--*F%`;=6\'7G2/;U@#[!9`4DOWY2Q&lt;.._P.&lt;I=LEL56B*WOR&gt;4VULD@7^/-VSM;^-78=2FX-K4%E@Q'+&lt;99ZFO"*G7(=92S.X.7+&gt;M?OJ;[8HO%Z_N&lt;#9=C7:ZC6Q%8V%G'';:_.C#&amp;+P3N+GL@C.!T,N3M\/=_PZV:83EVQP4X)2.5EXCOMG+=W1U6JQ9R?TQ&lt;2L4'!=XU@(M5W/9Y?X"XKO)&lt;Z1S^,N^#E1(%E/-/0VBZI`T&amp;#7R*Q/.=&gt;(V2!7WD#%\&gt;7_V4/%CY5*X_O=A0_:-\N'-*;KG%GJKM;E??'JH1X^S&amp;CGRK0FOD.4JHK-:;I"Z;?@G4,V9W/:EF@];SR40^'6+2'RGJZ,G6JL5K9+N78+.J&gt;[)=;`N;?&lt;4X[90%H_JN4-3]#HR'A,;NY!GS4I&lt;1LU`T7&amp;PA%,[1^S?(`+)@C/':&amp;)\&lt;T1]IYOD!!&gt;Y2BYRY.RBSXC\X00&amp;,?/%^??JWS:@.!AD=3KB-,H*"1CWF$)BR*-.H7H%AI$.(Q#1\17I@GR5*1.PC,MEC.]=N&gt;M]/&amp;IPJ"(1Q?G)D`-U:A%:K&lt;2N/F`&amp;ZT!U&gt;R!97G"1NT+.G4(]EP[&gt;U'(D'529KGK(E46#]7_=4D2V%NEYP2[G+R^=W\S-CS*EFX;F_YOG)*`(N*B9(TLTE$[280[4;5,\F2F::CV"BEG`;,:*L^I"C^NTV3'4&lt;^INMEPGF&amp;'9S@4OT\'AN/&lt;4[VZ'1&lt;&lt;B?L&gt;C=RL@JB?]X:ZT9O^02&lt;J:M`6#3;@8CF[C]L93)T0V=2Y]C/!Z#"-S+'QZ2VY9_?8WZ_5)^PJ57IVA&amp;D.Y#A][7!P3$"W47\FZ2$G-*H9$&lt;G63_@+F[C]_6@K?1`V`+)GBT-&amp;MJXLK2T/IJWT*4NIY&lt;49Q:6TS/&amp;+P[\G*$N,=UB*[:-/V@G&amp;*C^[RU%QK`/:)NLZ,XJO:G8`/^(`@*.X$&lt;S`LL3-?%:UA&lt;WMN&amp;RZ,#_N5"YLV'KQG*A75(],0+#N"EN.KU%./L!FRWL!TQ^%IEMCI78'3B!QK12/[?&gt;KD&lt;93"$.7!M_J6),1C+I%+U&gt;5*&lt;D&amp;N",5:-^+NZF5AB*.*8D15!G=5PE`.WMF?-R9#3KA&amp;C&lt;$BKS6!(ZPL!16%&amp;.FT&lt;)[0'WI""\;HKH-=Y:+Y.(;S8DL9Y_O%IT#1*O'%:FVT6]VK13F3C79HY$8K,N&amp;[284X#V[8&lt;XDF;Y)(Q/RMC\L*;`?KH,DX3)BX"UVXC`[/\F@Z+4P&amp;]G`\84XC^YY&lt;@?,$HQ.^YM/DJ$\27]/`X\2I?(?,XL,Z(\2+0F_596SP]CCO6]%\ZD=,RJ.\B&gt;^N4,VX13U"_.73+%*7+`OU0Z=\]RY5TH&lt;255`&amp;[N[9?&gt;T/X4!IM[QM&gt;[\-"07$;P?)TOLD/SYE:U;+.#4L1*BB\QU%.422^*B:)@O3L'4,.#T]XUD/SZEJQY=7&gt;G*[.AJEXY?:NOS.#;A+RD0MQ%'@R0FI$*9BDNFW:/MMEL&gt;;++5/O]DHR)9;TADUJW#E3YG:U3*$YQ,F;HL_\FX@3`XLE@UBV485T(BO&amp;3/C4,ZE!JVK0VOJ'/H0\X,+]?)+TG'FO`EX*S!+98&amp;M+BS8.8],2_/AC.$Y=:TIOW9W7%!J$Z]E_B0\GEZBZ&lt;3@DRLA*?AQM]%*W-@3JNT&amp;I\YNA35_3]LX?O]!JXDY+`A:TE@:A=:*A(F`-0]]&gt;YXUP_`2__=N'2M(^.I?U*]U-W@^8]`56#7!!!!!!!%!!!!UA!!!!1!!!!!!!!!$!!"1E2)5!!!!!!!!Q!!!!1!!!!!!!!!9A!!!(*YH'.A9-A4E'$[RV$XFY&amp;*Y#O1)@W8A6H1D`%X!Q/HH]"B)-UI)!E5FPX,Q#[I$2&lt;70K,,Q1!&amp;KGS-(*)=BQ5ZQ$)=,2I-````Z`B[Z"J=R2%@/&amp;.FFDS("!!59BE!!!!!!!!%!!!!"Q!!"Q!!!!!(!!!!)6^O;6^-98.U3WZP&gt;WZ0&gt;WZJ&lt;G&gt;-6E.M98.T1WRV=X2F=A!!!-YF!)!!!!!!!1!)!$$`````!!%!!!!!!,)!!!!'!!Z!-P````]%QL?_NA!!/E"Q!!Y&amp;37ZT&gt;()!!#5!A!!!!!!"!!1!!!!"!!!!!!!!&amp;F:*5U%A=G6T&lt;X6S9W5A&lt;G&amp;N:3"P&gt;81!!":!1!!"`````Q!"#&amp;6B=H2@=G6G!!!11$$`````"N@7N`OULA!!'E"!!!(`````!!--18*S,6*F:WFT&gt;'6S!!!C1&amp;!!!Q!!!!)!""2(,66B=H1N1WRB=X-O&lt;(:D&lt;'&amp;T=Q!!!1!&amp;!!!!!!!!!"J-6E.M98.T5(*J&gt;G&amp;U:52B&gt;'&amp;597*0=G2F=A!!!&amp;EF!)!!!!!!!A!&amp;!!=!!!Q!1!!"`````Q!!!!%!!1!!!!U!!!!!!!!!!1!!!!)!!!!$!!!!"!!!!!5!!!!'!!!!"Q!!!!A!!!!*!!!!#A!!!!M!!!!-!!!!!!!!!"N-6E.M98.T5(*J&gt;G&amp;U:52B&gt;'&amp;5;7VF=X2B&lt;8!!!!!:*1#!!!!!!!%!"1!(!!!"!!$GG*,E!!!!!!!!!#:-6E.M98.T5(*J&gt;G&amp;U:52B&gt;'&amp;-98.U18"Q&lt;'FF:&amp;2J&lt;76T&gt;'&amp;N=!!!!"EF!)!!!!!!!1!&amp;!!=!!!%!!/;9EO1!!!!!!!!!'ER71WRB=X.1=GFW982F2'&amp;U962Z='6%:8.D!!!#.S5!A!!!!!!"!!A!-0````]!!1!!!!!#'Q!!!"%!$E!S`````Q4#N\[W!!![1(!!$A6*&lt;H.U=A!!*1#!!!!!!!%!"!!!!!%!!!!!!!!76EF413"S:8.P&gt;8*D:3"O97VF)'^V&gt;!!!&amp;E"!!!(`````!!%)67&amp;S&gt;&amp;^S:79!!""!-0````]'V^;X_\3O!!!;1%!!!@````]!!QR"=H)N5G6H;8.U:8)!!"Y!.`````]!"#5!A!!!!!!"!!1!!!!"!!!!!!!!!$B!=!!/"5FO=X2S!!%!"35!A!!!!!!"!!1!!!!"!!!!!!!!%F:*5U%A=G6T&lt;X6S9W5A&lt;G&amp;N:1!!&amp;U!(!""C986E)(*B&gt;'5A+$EW-$!J!!!41!9!$72B&gt;'%A9GFU=S!I/#E!-5!7!!5%4G^O:1.0:'1%28:F&lt;A2.98*L"6.Q97.F!!!0='&amp;S;82Z)#AQ/GZP&lt;G5J!"N!"A!6=X2P=#"C;82T)#AR-$IA-3"C;81J!"N!"A!6:GRP&gt;S"D&lt;WZU=G^M)#AQ/GZP&lt;G5J!"6!"Q!0&gt;'FN:7^V&gt;#!I-4"T:7-J!#"!)2N&amp;&lt;G&amp;C&lt;'5A6'6S&lt;7FO982J&lt;WY+1WBB=C!I6#E!+5!&amp;!#.U:8*N;7ZB&gt;'FP&lt;C"D;'&amp;S#CAQ?%%A03!H8'YH)$UA4%9J)!!C1&amp;!!#1!'!!=!#!!*!!I!#Q!-!!U!$ACULL`;SPW_X1!!*%"1!!1!!!!#!!1!$R2(,66B=H1N1WRB=X-O&lt;(:D&lt;'&amp;T=Q!!!1!1!!!!!!!!!"Z-6E.M98.T5(*J&gt;G&amp;U:52B&gt;'&amp;%:GRU2'&amp;U96.J?G5!!!!:*1#!!!!!!!%!"1!$!!!"!!!!!!!C!!!!!!!!!"J-6E.M98.T5(*J&gt;G&amp;U:52B&gt;'&amp;%:GRU2'&amp;U91!!!EUF!)!!!!!!%1!/1$,`````"-+XPL9!!$J!=!!/"5FO=X2S!!!F!)!!!!!!!1!%!!!!!1!!!!!!!":736.")(*F=W^V=G.F)'ZB&lt;75A&lt;X6U!!!71%!!!@````]!!1B698*U8X*F:A!!%%!Q`````Q&lt;8VL@\N+Y!!"J!1!!"`````Q!$$%&amp;S=CV3:7&gt;J=X2F=A!!(A!X`````Q!%*1#!!!!!!!%!"!!!!!%!!!!!!!!!/%"Q!!Y&amp;37ZT&gt;()!!1!&amp;*1#!!!!!!!%!"!!!!!%!!!!!!!!36EF413"S:8.P&gt;8*D:3"O97VF!!!81!=!%'*B&gt;71A=G&amp;U:3!I/49Q-#E!!".!"A!.:'&amp;U93"C;82T)#AY+1!R1"9!"12/&lt;WZF!U^E:!2&amp;&gt;G6O"%VB=GM&amp;5X"B9W5!!!^Q98*J&gt;(EA+$![&lt;G^O:3E!'U!'!"6T&gt;'^Q)'*J&gt;(-A+$%Q/C!R)'*J&gt;#E!'U!'!"6G&lt;'^X)'.P&lt;H2S&lt;WQA+$![&lt;G^O:3E!&amp;5!(!!^U;7VF&lt;X6U)#AR-(.F9SE!)%!B'U6O97*M:3"5:8*N;7ZB&gt;'FP&lt;AJ$;'&amp;S)#B5+1!J1!5!)X2F=GVJ&lt;G&amp;U;7^O)'.I98)++$"Y13!^)#&gt;=&lt;C=A03"-2CEA!#*!5!!*!!9!"Q!)!!E!#A!,!!Q!$1!/#,3OP^L+`&lt;\&gt;!!!E1&amp;!!"!!!!!)!"!!0&amp;%=N67&amp;S&gt;#V$&lt;'&amp;T=SZM&gt;G.M98.T!!!"!""16%AQ!!!!"!!!!!!!!!!!!!!!!!!!!!!!!#7!!!A!!!!+!!!!!#=1!1I!!!!!!!!!"!!7!!]!!!!%!!!"$A!!!#A!!!!#!!!%!!!!!!Y!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!#&gt;1!!"".YH)637U]4124_SL;F)04#86!9LOWK.55422+4&lt;1A9%C].I%]G/OR/M8(:&lt;7;HC'`]"J`]&amp;4R6?2+.]5F@4%T5G*DY9(T7:W0UT&amp;)%B91ZW4/TXTFT,N]=!(EEL8/`;56@&lt;GU`";;N+J+R?3^1%BD("GB&amp;%!VVO(JOT3]7G23"8Z/W9"Z@&amp;=SP+4*9&amp;C)[%C+*GVSK/V+5A&lt;26U&amp;D]Q`ONH`6.I0_PF^&amp;7F$+`)&amp;9KA2+5&lt;"!81TR[7&amp;:-\;MLANBB0BU(+Q.[L7;EFXH.9:)LQ8+8,B1+*N"JR&gt;(O=-8:=E5&amp;,$&gt;F9N,K13R[X@?%==.RIL.LQIN?Y`*_&lt;,(+&lt;9K5KH*:51^:LD$NE:/*!9L2(3C`WIAR7:BGE`L=-*6&gt;`Q'T@5^*X^W\V5U&amp;J62F62"J_EYA&lt;"0-'B[9^@CS+^C3E+M6D[O+\\8/X//3Z::-G&amp;9-IWL0QGSSN/9+[U6WG76P?VH;LM[:$#.7#3W)IRE*WFNR$'VI2T*2XXT_[@7P\=^!#4__08\UF@BK[LK3VQ_6HX&amp;Z%*RVVWS^J`]"&lt;?7'-48.4;24S2&gt;@XDR\^V&lt;(?P+K`B')E6!CBZ\B/T,U9T2_=2[&gt;;+&amp;OD&lt;+\AI3V9@A,;A=1@JE'IU3OX?B"LV&amp;TSF2P/)99Q2%$3"XNDF!`X1L(;R^W!G-Y=F3IT';NYC"U'(X1L!VC#+QB1Y2GU"&amp;W@BQ$/)E21[U\V&amp;G*?/D$+*XME*-)"I`AJUEL3JT!8?B]=R3$)5N@*J1=]&lt;1LG99=209M:CA\(%&gt;Q+MQ^BD1[U%8\/#:Q'G=;^2B)U8G#*"7W_^^=5*`;:YB]&gt;9H$Q"`BY^O&gt;!!!!!!!!F1!"!!)!!Q!&amp;!!!!7!!2!!!!!!!2!0%!Z1!!!'M!%1!!!!!!%1$R!/5!!!"_!"%!!!!!!"%!]1$F!!!!E9!!A!#!!!!2!0%!Z1!!!*/!!)!!A!!!%1$R!/5347FD=G^T&lt;W:U)&amp;FB3'6J)&amp;6*%EVJ9X*P=W^G&gt;#":95BF;3"632*.;7.S&lt;X.P:H1A77&amp;):7EA65E"-!%R!!!!5F.31QU+!!.-6E.$4%*76Q!!*;1!!!5*!!!!)!!!*91!!!!!!!!!!!!!!#!!!!!U!!!%_!!!!#"-35*/!!!!!!!!!:"-6F.3!!!!!!!!!;236&amp;.(!!!!!!!!!&lt;B$1V.5!!!!!!!!!=R-38:J!!!!!!!!!?"$4UZ1!!!!!!!!!@2544AQ!!!!!1!!!AB%2E24!!!!!!!!!D"-372T!!!!!!!!!E2735.%!!!!!A!!!FB(1U2*!!!!!!!!!J2W:8*T!!!!"!!!!KB41V.3!!!!!!!!!QR(1V"3!!!!!!!!!S"*1U^/!!!!!!!!!T2J9WQY!!!!!!!!!UB$5%-S!!!!!!!!!VR-37:Q!!!!!!!!!X"'5%6Y!!!!!!!!!Y246&amp;)A!!!!!1!!!ZB'5%BC!!!!!!!!!]"'5&amp;.&amp;!!!!!!!!!^275%21!!!!!!!!!_B-37*E!!!!!!!!!`R#2%6Y!!!!!!!!"""#2%BC!!!!!!!!"#2#2&amp;.&amp;!!!!!!!!"$B73624!!!!!!!!"%R%6%B1!!!!!!!!"'".65F%!!!!!!!!"(2)36.5!!!!!!!!")B71V21!!!!!!!!"*R'6%&amp;#!!!!!!!!",!!!!!!`````Q!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!#!!!!!!!!!!!0````]!!!!!!!!!R!!!!!!!!!!!`````Q!!!!!!!!$9!!!!!!!!!!$`````!!!!!!!!!/!!!!!!!!!!!0````]!!!!!!!!"$!!!!!!!!!!!`````Q!!!!!!!!%5!!!!!!!!!!,`````!!!!!!!!!4Q!!!!!!!!!!0````]!!!!!!!!"6!!!!!!!!!!!`````Q!!!!!!!!'Y!!!!!!!!!!$`````!!!!!!!!!=A!!!!!!!!!!@````]!!!!!!!!$&lt;!!!!!!!!!!#`````Q!!!!!!!!8%!!!!!!!!!!$`````!!!!!!!!"WA!!!!!!!!!"0````]!!!!!!!!(A!!!!!!!!!!(`````Q!!!!!!!!?1!!!!!!!!!!D`````!!!!!!!!"[!!!!!!!!!!#@````]!!!!!!!!(M!!!!!!!!!!+`````Q!!!!!!!!@!!!!!!!!!!!$`````!!!!!!!!"^!!!!!!!!!!!0````]!!!!!!!!([!!!!!!!!!!!`````Q!!!!!!!!@]!!!!!!!!!!$`````!!!!!!!!#)!!!!!!!!!!!0````]!!!!!!!!-B!!!!!!!!!!!`````Q!!!!!!!!S-!!!!!!!!!!$`````!!!!!!!!$*Q!!!!!!!!!!P````]!!!!!!!!-J!!!!!!!!!!$`````Q!!!!!!!!V5!!!!!!!!!!$`````!!!!!!!!$A1!!!!!!!!!!0````]!!!!!!!!;F!!!!!!!!!!!`````Q!!!!!!!"K=!!!!!!!!!!$`````!!!!!!!!'K1!!!!!!!!!!0````]!!!!!!!!;N!!!!!!!!!!!`````Q!!!!!!!"K]!!!!!!!!!!$`````!!!!!!!!'S1!!!!!!!!!!0````]!!!!!!!!&lt;,!!!!!!!!!!!`````Q!!!!!!!#)Q!!!!!!!!!!$`````!!!!!!!!)DA!!!!!!!!!!0````]!!!!!!!!C1!!!!!!!!!!!`````Q!!!!!!!#*M!!!!!!!!!)$`````!!!!!!!!*/A!!!!!%%=N67&amp;S&gt;#V$&lt;'&amp;T=SZD&gt;'Q!!!!!</Property>
+	<Property Name="NI.LVClass.Geneology" Type="Xml"><String>
+
+<Name></Name>
+
+<Val>!!!!!22(,66B=H1N1WRB=X-O&lt;(:D&lt;'&amp;T=Q"16%AQ!!!!!!!!!!!!!!!!!!U!!1!!!!!!!!%!!!!"!":!5!!!$E=N67&amp;S&gt;#ZM&gt;G.M98.T!!!"!!!!!!!!!!!!!!%/4'&amp;C6EF&amp;6S"09GJF9X1!5&amp;2)-!!!!!!!!!!!!"A!A!!!!!!!!!!!!!!!!!!"!!!!!!!"!1!!!!)!$E!S`````Q4#N\[W!!!_!0(G"A5,!!!!!AZ(,66B=H1O&lt;(:D&lt;'&amp;T=QJ(,66B=H1O9X2M!"R!5!!"!!!/Q/$,P&gt;01SPW_X&lt;8%N.A!!!%!!1!!!!(`````5&amp;2)-!!!!!1!!!!!!!!!!!!!!1Z-97*73568)%^C;G6D&gt;!"16%AQ!!!!!!!!!!!!'!#!!!!!!!!!!!!!!!!!!!%!!!!!!!!#!!!!!A!/1$,`````"-+XPL9!!$Y!]?9'"1M!!!!#$E=N67&amp;S&gt;#ZM&gt;G.M98.T#E=N67&amp;S&gt;#ZD&gt;'Q!(%"1!!%!!!\!Y-O^U^$+`&lt;\&gt;N=3UW!!!!1!"!!!!!@````Z16%AQ!!!!"!!!!!!!!!!!!!!"$ERB9F:*26=A4W*K:7.U!&amp;"53$!!!!!!!!!!!!!9!)!!!!!!!!!!!!!!!!!!!1!!!!!!!1)!!!!.!!Z!-P````]%QL?_NA!!(A!X`````Q!%*1#!!!!!!!%!"!!!!!%!!!!!!!!!/%"Q!!Y&amp;37ZT&gt;()!!1!"*1#!!!!!!!%!"!!!!!%!!!!!!!!36EF413"S:8.P&gt;8*D:3"O97VF!!!81!=!%'*B&gt;71A=G&amp;U:3!I/49Q-#E!!".!"A!.:'&amp;U93"C;82T)#AY+1!R1"9!"12/&lt;WZF!U^E:!2&amp;&gt;G6O"%VB=GM&amp;5X"B9W5!!!^Q98*J&gt;(EA+$![&lt;G^O:3E!'U!'!"6T&gt;'^Q)'*J&gt;(-A+$%Q/C!R)'*J&gt;#E!'U!'!"6G&lt;'^X)'.P&lt;H2S&lt;WQA+$![&lt;G^O:3E!&amp;5!(!!^U;7VF&lt;X6U)#AR-(.F9SE!)%!B'U6O97*M:3"5:8*N;7ZB&gt;'FP&lt;AJ$;'&amp;S)#B5+1!J1!5!)X2F=GVJ&lt;G&amp;U;7^O)'.I98)++$"Y13!^)#&gt;=&lt;C=A03"-2CEA!#*!5!!*!!)!!Q!%!!5!"A!(!!A!#1!+#,3OP^L+`&lt;\&gt;!!"-!0(G"E(*!!!!!B2(,66B=H1N1WRB=X-O&lt;(:D&lt;'&amp;T=R"(,66B=H1N1WRB=X-O9X2M!"Z!5!!#!!!!#Q\!Y-O^U^$+`&lt;\&gt;N=3UW!!!!1!-!!!!!A!!!!$`````5&amp;2)-!!!!!1!!!!!!!!!!!!!*9!!#!!!!!I!!!!!*R!"#A!!!!%/4'&amp;C6EF&amp;6S"09GJF9X1!5&amp;2)-!!!!!!!!!!!!"A!A!!!!!!!!!!!!!!!!!!"!!!!!!!#!A!!!!]!$E!S`````Q4#N\[W!!!?!$@`````!!1F!)!!!!!!!1!%!!!!!1!!!!!!!!!Y1(!!$A6*&lt;H.U=A!"!!%F!)!!!!!!!1!%!!!!!1!!!!!!!"*736.")(*F=W^V=G.F)'ZB&lt;75!!"&gt;!"Q!19G&amp;V:#"S982F)#AZ.D!Q+1!!%U!'!!VE982B)'*J&gt;(-A+$AJ!$&amp;!&amp;A!&amp;"%ZP&lt;G5$4W2E"%6W:7Y%47&amp;S;Q64='&amp;D:1!!$X"B=GFU?3!I-$JO&lt;WZF+1!&lt;1!9!&amp;8.U&lt;X!A9GFU=S!I-4![)$%A9GFU+1!&lt;1!9!&amp;7:M&lt;X=A9W^O&gt;(*P&lt;#!I-$JO&lt;WZF+1!61!=!$X2J&lt;76P&gt;81A+$%Q=W6D+1!A1#%&lt;27ZB9GRF)&amp;2F=GVJ&lt;G&amp;U;7^O#E.I98)A+&amp;1J!#F!"1!D&gt;'6S&lt;7FO982J&lt;WYA9WBB=AII-(B")$UA*VRO*S!^)%R'+3!!/E"Q!!Y&amp;37ZT&gt;()!!#5!A!!!!!!"!!1!!!!"!!!!!!!!&amp;F:*5U%A=G6T&lt;X6S9W5A&lt;G&amp;N:3"P&gt;81!!"2!1!!"`````Q!,"ML^V_EA-A!!*%"1!!I!!A!$!!1!"1!'!!=!#!!*!!I!$!CULL`;SPW_X1!!4!$RZA:/MQ!!!!)52SV698*U,5.M98.T,GRW9WRB=X-12SV698*U,5.M98.T,G.U&lt;!!?1&amp;!!!A!!!!U/Q/$,P&gt;01SPW_X&lt;8%N.A!!!%!$A!!!!Q!!!!!!!!!!1!!!!)!!!!$!!!!"!!!!!5!!!!'!!!!"Q!!!!A!!!!*!!!!#P````^16%AQ!!!!"!!!!!!!!!!!!!!FA!!)!!!!#A!!!!!H%!%+!!!!!!!!!!%/4'&amp;C6EF&amp;6S"09GJF9X1!5&amp;2)-!!!!!!!!!!!!"A!A!!!!!!!!!!!!!!!!!!"!!!!!!!$!A!!!!]!$E!S`````Q4#N\[W!!!?!$@`````!!1F!)!!!!!!!1!%!!!!!1!!!!!!!!!Y1(!!$A6*&lt;H.U=A!"!!%F!)!!!!!!!1!%!!!!!1!!!!!!!"*736.")(*F=W^V=G.F)'ZB&lt;75!!"&gt;!"Q!19G&amp;V:#"S982F)#AZ.D!Q+1!!%U!'!!VE982B)'*J&gt;(-A+$AJ!$&amp;!&amp;A!&amp;"%ZP&lt;G5$4W2E"%6W:7Y%47&amp;S;Q64='&amp;D:1!!$X"B=GFU?3!I-$JO&lt;WZF+1!&lt;1!9!&amp;8.U&lt;X!A9GFU=S!I-4![)$%A9GFU+1!&lt;1!9!&amp;7:M&lt;X=A9W^O&gt;(*P&lt;#!I-$JO&lt;WZF+1!61!=!$X2J&lt;76P&gt;81A+$%Q=W6D+1!A1#%&lt;27ZB9GRF)&amp;2F=GVJ&lt;G&amp;U;7^O#E.I98)A+&amp;1J!#F!"1!D&gt;'6S&lt;7FO982J&lt;WYA9WBB=AII-(B")$UA*VRO*S!^)%R'+3!!)E"1!!E!!A!$!!1!"1!'!!=!#!!*!!I)N+[`WML^PNU!!$J!=!!/"5FO=X2S!!!F!)!!!!!!!1!%!!!!!1!!!!!!!":736.")(*F=W^V=G.F)'ZB&lt;75A&lt;X6U!!!71%!!!@````]!$!B698*U8X*F:A!!4A$RZA:0B1!!!!)52SV698*U,5.M98.T,GRW9WRB=X-12SV698*U,5.M98.T,G.U&lt;!!A1&amp;!!!Q!!!!M!$1\!Y-O^U^$+`&lt;\&gt;N=3UW!!!!1!/!!!!$!!!!!!!!!!"!!!!!A!!!!-!!!!%!!!!"1!!!!9!!!!(!!!!#!!!!!E!!!!+!!!!#V"53$!!!!!%!!!!!!!!!!!!!#7!!!A!!!!+!!!!!#=1!1I!!!!!!!!!!!!"$ERB9F:*26=A4W*K:7.U!&amp;"53$!!!!!!!!!!!!!9!)!!!!!!!!!!!!!!!!!!!1!!!!!!!!-!!!!0!!Z!-P````]%QL?_NA!!(A!X`````Q!%*1#!!!!!!!%!"!!!!!%!!!!!!!!!/%"Q!!Y&amp;37ZT&gt;()!!1!"*1#!!!!!!!%!"!!!!!%!!!!!!!!36EF413"S:8.P&gt;8*D:3"O97VF!!!81!=!%'*B&gt;71A=G&amp;U:3!I/49Q-#E!!".!"A!.:'&amp;U93"C;82T)#AY+1!R1"9!"12/&lt;WZF!U^E:!2&amp;&gt;G6O"%VB=GM&amp;5X"B9W5!!!^Q98*J&gt;(EA+$![&lt;G^O:3E!'U!'!"6T&gt;'^Q)'*J&gt;(-A+$%Q/C!R)'*J&gt;#E!'U!'!"6G&lt;'^X)'.P&lt;H2S&lt;WQA+$![&lt;G^O:3E!&amp;5!(!!^U;7VF&lt;X6U)#AR-(.F9SE!)%!B'U6O97*M:3"5:8*N;7ZB&gt;'FP&lt;AJ$;'&amp;S)#B5+1!J1!5!)X2F=GVJ&lt;G&amp;U;7^O)'.I98)++$"Y13!^)#&gt;=&lt;C=A03"-2CEA!#*!5!!*!!)!!Q!%!!5!"A!(!!A!#1!+#,3OP^L+`&lt;\&gt;!!![1(!!$A6*&lt;H.U=A!!*1#!!!!!!!%!"!!!!!%!!!!!!!!76EF413"S:8.P&gt;8*D:3"O97VF)'^V&gt;!!!&amp;E"!!!(`````!!Q)67&amp;S&gt;&amp;^S:79!!%Y!]?9'4Y5!!!!#&amp;%=N67&amp;S&gt;#V$&lt;'&amp;T=SZM&gt;G.M98.T%%=N67&amp;S&gt;#V$&lt;'&amp;T=SZD&gt;'Q!)%"1!!-!!!!,!!U/Q/$,P&gt;01SPW_X&lt;8%N.A!!!%!$A!!!!(````_5&amp;2)-!!!!!1!!!!!!!!!!!!!*9!!#!!!!!I!!!!!*R!"#A!!!!!!!!!!!!%/4'&amp;C6EF&amp;6S"09GJF9X1!5&amp;2)-!!!!!!!!!!!!"A!A!!!!!!!!!!!!!!!!!!"!!!!!!!!"!!!!!]!$E!S`````Q4#N\[W!!!?!$@`````!!1F!)!!!!!!!1!%!!!!!1!!!!!!!!!Y1(!!$A6*&lt;H.U=A!"!!%F!)!!!!!!!1!%!!!!!1!!!!!!!"*736.")(*F=W^V=G.F)'ZB&lt;75!!"&gt;!"Q!19G&amp;V:#"S982F)#AZ.D!Q+1!!%U!'!!VE982B)'*J&gt;(-A+$AJ!$&amp;!&amp;A!&amp;"%ZP&lt;G5$4W2E"%6W:7Y%47&amp;S;Q64='&amp;D:1!!$X"B=GFU?3!I-$JO&lt;WZF+1!&lt;1!9!&amp;8.U&lt;X!A9GFU=S!I-4![)$%A9GFU+1!&lt;1!9!&amp;7:M&lt;X=A9W^O&gt;(*P&lt;#!I-$JO&lt;WZF+1!61!=!$X2J&lt;76P&gt;81A+$%Q=W6D+1!A1#%&lt;27ZB9GRF)&amp;2F=GVJ&lt;G&amp;U;7^O#E.I98)A+&amp;1J!#F!"1!D&gt;'6S&lt;7FO982J&lt;WYA9WBB=AII-(B")$UA*VRO*S!^)%R'+3!!)E"1!!E!!A!$!!1!"1!'!!=!#!!*!!I)N+[`WML^PNU!!$J!=!!/"5FO=X2S!!!F!)!!!!!!!1!%!!!!!1!!!!!!!":736.")(*F=W^V=G.F)'ZB&lt;75A&lt;X6U!!!71%!!!@````]!$!B698*U8X*F:A!!4A$RZA:0B1!!!!)52SV698*U,5.M98.T,GRW9WRB=X-12SV698*U,5.M98.T,G.U&lt;!!A1&amp;!!!Q!!!!M!$1\!Y-O^U^$+`&lt;\&gt;N=3UW!!!!1!/!!!!!@````Z16%AQ!!!!"!!!!!!!!!!!!!!FA!!)!!!!#A!!!!!H%!%+!!!!!!!!!!!!!1Z-97*73568)%^C;G6D&gt;!"16%AQ!!!!!!!!!!!!'!#!!!!!!!!!!!!!!!!!!!%!!!!!!!!&amp;!!!!$Q!/1$,`````"-+XPL9!!"Y!.`````]!"#5!A!!!!!!"!!1!!!!"!!!!!!!!!$B!=!!/"5FO=X2S!!%!!35!A!!!!!!"!!1!!!!"!!!!!!!!%F:*5U%A=G6T&lt;X6S9W5A&lt;G&amp;N:1!!&amp;U!(!""C986E)(*B&gt;'5A+$EW-$!J!!!41!9!$72B&gt;'%A9GFU=S!I/#E!-5!7!!5%4G^O:1.0:'1%28:F&lt;A2.98*L"6.Q97.F!!!0='&amp;S;82Z)#AQ/GZP&lt;G5J!"N!"A!6=X2P=#"C;82T)#AR-$IA-3"C;81J!"N!"A!6:GRP&gt;S"D&lt;WZU=G^M)#AQ/GZP&lt;G5J!"6!"Q!0&gt;'FN:7^V&gt;#!I-4"T:7-J!#"!)2N&amp;&lt;G&amp;C&lt;'5A6'6S&lt;7FO982J&lt;WY+1WBB=C!I6#E!+5!&amp;!#.U:8*N;7ZB&gt;'FP&lt;C"D;'&amp;S#CAQ?%%A03!H8'YH)$UA4%9J)!!C1&amp;!!#1!#!!-!"!!&amp;!!9!"Q!)!!E!#ACULL`;SPW_X1!!/E"Q!!Y&amp;37ZT&gt;()!!#5!A!!!!!!"!!1!!!!"!!!!!!!!&amp;F:*5U%A=G6T&lt;X6S9W5A&lt;G&amp;N:3"P&gt;81!!":!1!!"`````Q!-#&amp;6B=H2@=G6G!!"/!0(G"E_&amp;!!!!!B2(,66B=H1N1WRB=X-O&lt;(:D&lt;'&amp;T=R"(,66B=H1N1WRB=X-O9X2M!#"!5!!$!!!!#Q!.$M$AS\X4U-L^PNWVR,49!!!"!!Y!!!!"`````F"53$!!!!!%!!!!!!!!!!!!!#7!!!A!!!!+!!!!!#=1!1I!!!!!!!!!!!!"$ERB9F:*26=A4W*K:7.U!&amp;"53$!!!!!!!!!!!!!9!)!!!!!!!!!!!!!!!!!!!1!!!!!!!!!!!!!0!!Z!-P````]%QL?_NA!!(A!X`````Q!%*1#!!!!!!!%!"!!!!!%!!!!!!!!!/%"Q!!Y&amp;37ZT&gt;()!!1!"*1#!!!!!!!%!"!!!!!%!!!!!!!!36EF413"S:8.P&gt;8*D:3"O97VF!!!81!=!%'*B&gt;71A=G&amp;U:3!I/49Q-#E!!".!"A!.:'&amp;U93"C;82T)#AY+1!R1"9!"12/&lt;WZF!U^E:!2&amp;&gt;G6O"%VB=GM&amp;5X"B9W5!!!^Q98*J&gt;(EA+$![&lt;G^O:3E!'U!'!"6T&gt;'^Q)'*J&gt;(-A+$%Q/C!R)'*J&gt;#E!'U!'!"6G&lt;'^X)'.P&lt;H2S&lt;WQA+$![&lt;G^O:3E!&amp;5!(!!^U;7VF&lt;X6U)#AR-(.F9SE!)%!B'U6O97*M:3"5:8*N;7ZB&gt;'FP&lt;AJ$;'&amp;S)#B5+1!J1!5!)X2F=GVJ&lt;G&amp;U;7^O)'.I98)++$"Y13!^)#&gt;=&lt;C=A03"-2CEA!#*!5!!*!!)!!Q!%!!5!"A!(!!A!#1!+#,3OP^L+`&lt;\&gt;!!![1(!!$A6*&lt;H.U=A!!*1#!!!!!!!%!"!!!!!%!!!!!!!!76EF413"S:8.P&gt;8*D:3"O97VF)'^V&gt;!!!&amp;E"!!!(`````!!Q)67&amp;S&gt;&amp;^S:79!!%Y!]?9'4Y5!!!!#&amp;%=N67&amp;S&gt;#V$&lt;'&amp;T=SZM&gt;G.M98.T%%=N67&amp;S&gt;#V$&lt;'&amp;T=SZD&gt;'Q!)%"1!!-!!!!,!!U/Q/$,P&gt;01SPW_X&lt;8%N.A!!!%!$A!!!!(````_5&amp;2)-!!!!!1!!!!!!!!!!!!!*9!!#!!!!!I!!!!!*R!"#A!!!!!!!!!!!!%/4'&amp;C6EF&amp;6S"09GJF9X1!5&amp;2)-!!!!!!!!!!!!"A!A!!!!!!!!!!!!!!!!!!"!!!!!!!"!!!!!"%!$E!S`````Q4#N\[W!!!?!$@`````!!1F!)!!!!!!!1!%!!!!!1!!!!!!!!!Y1(!!$A6*&lt;H.U=A!"!!%F!)!!!!!!!1!%!!!!!1!!!!!!!"*736.")(*F=W^V=G.F)'ZB&lt;75!!"&gt;!"Q!19G&amp;V:#"S982F)#AZ.D!Q+1!!%U!'!!VE982B)'*J&gt;(-A+$AJ!$&amp;!&amp;A!&amp;"%ZP&lt;G5$4W2E"%6W:7Y%47&amp;S;Q64='&amp;D:1!!$X"B=GFU?3!I-$JO&lt;WZF+1!&lt;1!9!&amp;8.U&lt;X!A9GFU=S!I-4![)$%A9GFU+1!&lt;1!9!&amp;7:M&lt;X=A9W^O&gt;(*P&lt;#!I-$JO&lt;WZF+1!61!=!$X2J&lt;76P&gt;81A+$%Q=W6D+1!A1#%&lt;27ZB9GRF)&amp;2F=GVJ&lt;G&amp;U;7^O#E.I98)A+&amp;1J!#F!"1!D&gt;'6S&lt;7FO982J&lt;WYA9WBB=AII-(B")$UA*VRO*S!^)%R'+3!!)E"1!!E!!A!$!!1!"1!'!!=!#!!*!!I)N+[`WML^PNU!!$J!=!!/"5FO=X2S!!!F!)!!!!!!!1!%!!!!!1!!!!!!!":736.")(*F=W^V=G.F)'ZB&lt;75A&lt;X6U!!!71%!!!@````]!$!B698*U8X*F:A!!%%!Q`````Q&lt;8VL@\N+Y!!"J!1!!"`````Q!/$%&amp;S=CV3:7&gt;J=X2F=A!!5!$RZJC2.1!!!!)52SV698*U,5.M98.T,GRW9WRB=X-12SV698*U,5.M98.T,G.U&lt;!!C1&amp;!!"!!!!!M!$1!0$M$AS\X4U-L^PNWVR,49!!!"!"!!!!!.!!!!!!!!!!%!!!!#!!!!!Q!!!!1!!!!&amp;!!!!"A!!!!=!!!!)!!!!#1!!!!I!!!!,`````V"53$!!!!!%!!!!!!!!!!!!!#7!!!A!!!!+!!!!!#=1!1I!!!!!!!!!!!!!!!!!!1Z-97*73568)%^C;G6D&gt;!"16%AQ!!!!!!!!!!!!'!#!!!!!!!!!!!!!!!!!!!%!!!!!!!)!!!!!"A!/1$,`````"-+XPL9!!$J!=!!/"5FO=X2S!!!F!)!!!!!!!1!%!!!!!1!!!!!!!":736.")(*F=W^V=G.F)'ZB&lt;75A&lt;X6U!!!71%!!!@````]!!1B698*U8X*F:A!!%%!Q`````Q&lt;8VL@\N+Y!!"J!1!!"`````Q!$$%&amp;S=CV3:7&gt;J=X2F=A!!4A$RZJC38!!!!!)52SV698*U,5.M98.T,GRW9WRB=X-12SV698*U,5.M98.T,G.U&lt;!!A1&amp;!!!Q!!!!)!"!\!Y-O^U^$+`&lt;\&gt;N=3UW!!!!1!&amp;!!!!!Q!!!!!!!!!,!!!!$&amp;"53$!!!!!%!!!!!!!!!!!!!!!!!!!!!!%/4'&amp;C6EF&amp;6S"09GJF9X1!5&amp;2)-!!!!!!!!!!!!"A!A!!!!!!!!!!!!!!!!!!"!!!!!!!$!!!!!"%!$E!S`````Q4#N\[W!!![1(!!$A6*&lt;H.U=A!!*1#!!!!!!!%!"!!!!!%!!!!!!!!76EF413"S:8.P&gt;8*D:3"O97VF)'^V&gt;!!!&amp;E"!!!(`````!!%)67&amp;S&gt;&amp;^S:79!!""!-0````]'V^;X_\3O!!!;1%!!!@````]!!QR"=H)N5G6H;8.U:8)!!"Y!.`````]!"#5!A!!!!!!"!!1!!!!"!!!!!!!!!$B!=!!/"5FO=X2S!!%!"35!A!!!!!!"!!1!!!!"!!!!!!!!%F:*5U%A=G6T&lt;X6S9W5A&lt;G&amp;N:1!!&amp;U!(!""C986E)(*B&gt;'5A+$EW-$!J!!!41!9!$72B&gt;'%A9GFU=S!I/#E!-5!7!!5%4G^O:1.0:'1%28:F&lt;A2.98*L"6.Q97.F!!!0='&amp;S;82Z)#AQ/GZP&lt;G5J!"N!"A!6=X2P=#"C;82T)#AR-$IA-3"C;81J!"N!"A!6:GRP&gt;S"D&lt;WZU=G^M)#AQ/GZP&lt;G5J!"6!"Q!0&gt;'FN:7^V&gt;#!I-4"T:7-J!#"!)2N&amp;&lt;G&amp;C&lt;'5A6'6S&lt;7FO982J&lt;WY+1WBB=C!I6#E!+5!&amp;!#.U:8*N;7ZB&gt;'FP&lt;C"D;'&amp;S#CAQ?%%A03!H8'YH)$UA4%9J)!!C1&amp;!!#1!'!!=!#!!*!!I!#Q!-!!U!$ACULL`;SPW_X1!!5!$RZJC3Z!!!!!)52SV698*U,5.M98.T,GRW9WRB=X-12SV698*U,5.M98.T,G.U&lt;!!C1&amp;!!"!!!!!)!"!!0$M$AS\X4U-L^PNWVR,49!!!"!"!!!!!%!!!!!!!!!!%!!!!#`````V"53$!!!!!%!!!!!!!!!!!!!!!!!!!!!!!!*9!!#!!!!!I!!!!!*R!"#A!!!!!!!1Z-97*73568)%^C;G6D&gt;!"16%AQ!!!!!!!!!!!!'!#!!!!!!!!!!!!!!!5!!!!/2SV698*U,GRW9WRB=X-!!!!52SV698*U,5.M98.T,GRW9WRB=X-!!!!A2SV698*U,5.M98.T,GRW9WRB=X/YM&lt;'_,GRW9WRB=X-!!!!M2SV698*U,5.M98.T,GRW9WRB=X/YM&lt;'_,GRW9WRB=X/YM&lt;'_,GRW9WRB=X-!!!!=2SV698*U,5.M98.T,GRW9WRB=X-O&lt;(:D&lt;'&amp;T=Q</Val>
+
+</String>
+
+</Property>
+	<Property Name="NI.LVClass.IsTransferClass" Type="Bool">false</Property>
+	<Property Name="NI.LVClass.LowestCompatibleVersion" Type="Str">1.0.0.0</Property>
+	<Property Name="NI.SortType" Type="Int">3</Property>
+	<Item Name="G-Uart-Class.ctl" Type="Class Private Data" URL="G-Uart-Class.ctl">
+		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
+	</Item>
+	<Item Name="Methods" Type="Folder">
+		<Item Name="Private" Type="Folder">
+			<Item Name="G-Open-Uart.vi" Type="VI" URL="../G-Open-Uart.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1352671760</Property>
+			</Item>
+			<Item Name="G-Parse-Uart_config.vi" Type="VI" URL="../G-Parse-Uart_config.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1107821072</Property>
+			</Item>
+			<Item Name="G-Parse-Uart_config2.vi" Type="VI" URL="../G-Parse-Uart_config2.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1082130960</Property>
+			</Item>
+			<Item Name="G-Read-Uart_config.vi" Type="VI" URL="../G-Read-Uart_config.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">4</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1342710288</Property>
+			</Item>
+		</Item>
+		<Item Name="Public" Type="Folder">
+			<Item Name="Register-Uart.ctl" Type="VI" URL="../Register-Uart.ctl">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">1048576</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">9</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1074266624</Property>
+			</Item>
+			<Item Name="G-Uart-Init.vi" Type="VI" URL="../G-Uart-Init.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1107821072</Property>
+			</Item>
+			<Item Name="G-Uart-Close.vi" Type="VI" URL="../G-Uart-Close.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1107821072</Property>
+			</Item>
+			<Item Name="G-Uart-Push_data.vi" Type="VI" URL="../G-Uart-Push_data.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">16777344</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1350574608</Property>
+			</Item>
+			<Item Name="G-Uart-Receive_data.vi" Type="VI" URL="../G-Uart-Receive_data.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">16777344</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1350574608</Property>
+			</Item>
+			<Item Name="G-Class_Ref.vi" Type="VI" URL="../G-Class_Ref.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">16777344</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1342710288</Property>
+			</Item>
+		</Item>
+		<Item Name="Subvi" Type="Folder">
+			<Item Name="G-Uart_config-init.vi" Type="VI" URL="../G-Uart_config-init.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">5</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1074274832</Property>
+			</Item>
+			<Item Name="Sorted ARR Data.vi" Type="VI" URL="../Sorted ARR Data.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1082143248</Property>
+			</Item>
+			<Item Name="G-del_tab.vi" Type="VI" URL="../G-del_tab.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1082130960</Property>
+			</Item>
+			<Item Name="Move_empty.vi" Type="VI" URL="../Move_empty.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1107821072</Property>
+			</Item>
+			<Item Name="Remove_empty-Uart.vi" Type="VI" URL="../Remove_empty-Uart.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1082143248</Property>
+			</Item>
+		</Item>
+	</Item>
+	<Item Name="Property" Type="Folder">
+		<Item Name="路径" Type="Property Definition">
+			<Property Name="NI.ClassItem.Property.LongName" Type="Str">路径</Property>
+			<Property Name="NI.ClassItem.Property.ShortName" Type="Str">路径</Property>
+			<Property Name="NI.ClassItem.Property.SortKey" Type="Int">-1</Property>
+			<Item Name="G-R-Uart-Path.vi" Type="VI" URL="../G-R-Uart-Path.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">33554432</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">4</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1082139136</Property>
+			</Item>
+			<Item Name="G-W-Uart-Path.vi" Type="VI" URL="../G-W-Uart-Path.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">5</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1117782528</Property>
+			</Item>
+		</Item>
+		<Item Name="Uart_ref" Type="Property Definition">
+			<Property Name="NI.ClassItem.Property.LongName" Type="Str">Uart_ref</Property>
+			<Property Name="NI.ClassItem.Property.ShortName" Type="Str">Uart_ref</Property>
+			<Property Name="NI.ClassItem.Property.SortKey" Type="Int">-1</Property>
+			<Item Name="G-R-Uart_ref.vi" Type="VI" URL="../G-R-Uart_ref.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">33554432</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">4</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1082139136</Property>
+			</Item>
+			<Item Name="G-W-Uart_ref.vi" Type="VI" URL="../G-W-Uart_ref.vi">
+				<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+				<Property Name="NI.ClassItem.Flags" Type="Int">33554432</Property>
+				<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">5</Property>
+				<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+				<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+				<Property Name="NI.ClassItem.State" Type="Int">1082139136</Property>
+			</Item>
+		</Item>
+	</Item>
+	<Item Name="Example" Type="Folder">
+		<Item Name="Tester.vi" Type="VI" URL="../Tester.vi">
+			<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+			<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+			<Property Name="NI.ClassItem.InvokeUsage" Type="UInt">0</Property>
+			<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+			<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+			<Property Name="NI.ClassItem.State" Type="Int">1082130960</Property>
+		</Item>
+	</Item>
+</LVClass>
